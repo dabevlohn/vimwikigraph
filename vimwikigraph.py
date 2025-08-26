@@ -9,8 +9,8 @@ digraph md_links {
 fontname="Helvetica,Arial,sans-serif";
 node[fontname="Helvetica,Arial,sans-serif" color = "#00ff22" fontcolor="#f8f8f8"];
 edge[fontname="Helvetica,Arial,sans-serif" color = "cyan" fontcolor="#f8f8f8"];
-layout=twopi;
-graph[ranksep=3,overlap=voronoi bgcolor="#1e1e2e"];
+layout=neato;
+graph[ranksep=3,overlap=prism bgcolor="#1e1e2e"];
 """
 
 def collect_md_graph(directory):
