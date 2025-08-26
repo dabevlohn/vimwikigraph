@@ -7,10 +7,10 @@ from collections import defaultdict
 fmt = """
 digraph md_links {
 fontname="Helvetica,Arial,sans-serif";
-node[fontname="Helvetica,Arial,sans-serif" color = "#00ff22" fontcolor="#f8f8f8"];
-edge[fontname="Helvetica,Arial,sans-serif" color = "cyan" fontcolor="#f8f8f8"];
+node[fontname="Helvetica,Arial,sans-serif" color="blue" fontcolor="lightgray"];
+edge[fontname="Helvetica,Arial,sans-serif" color="cyan" fontcolor="green"];
 layout=neato;
-graph[ranksep=3,overlap=prism bgcolor="#1e1e2e"];
+graph[ranksep=3,overlap=prism bgcolor="black"];
 """
 
 def collect_md_graph(directory):
